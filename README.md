@@ -4,6 +4,8 @@
 
 # Worx Landroid Vision PLUS
 
+<a href="https://github.com/ADNPolymerase/ha-landroid-vision/blob/main/README.fr.md"><img src="https://raw.githubusercontent.com/ADNPolymerase/ha-landroid-vision/main/docs/lang-fr.svg" alt="Lire en français" height="60"></a>
+
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
 [![GitHub Release](https://badgen.net/github/release/ADNPolymerase/ha-landroid-vision)](https://github.com/ADNPolymerase/ha-landroid-vision/releases)
 [![Validate](https://github.com/ADNPolymerase/ha-landroid-vision/actions/workflows/validate.yml/badge.svg)](https://github.com/ADNPolymerase/ha-landroid-vision/actions/workflows/validate.yml)
@@ -16,8 +18,6 @@
 
 
 Home Assistant integration for Worx Landroid Vision, Vision Cloud and RTK mowers, built on [`pyworxcloud`](https://github.com/MTrab/pyworxcloud), with its own dashboard card.
-
-> 🇫🇷 [Lire en français](README.fr.md)
 
 ## Features
 

@@ -4,6 +4,8 @@
 
 # Worx Landroid Vision PLUS
 
+<a href="https://github.com/ADNPolymerase/ha-landroid-vision/blob/main/README.md"><img src="https://raw.githubusercontent.com/ADNPolymerase/ha-landroid-vision/main/docs/lang-en.svg" alt="Read in English" height="60"></a>
+
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
 [![GitHub Release](https://badgen.net/github/release/ADNPolymerase/ha-landroid-vision)](https://github.com/ADNPolymerase/ha-landroid-vision/releases)
 [![Validate](https://github.com/ADNPolymerase/ha-landroid-vision/actions/workflows/validate.yml/badge.svg)](https://github.com/ADNPolymerase/ha-landroid-vision/actions/workflows/validate.yml)
@@ -16,8 +18,6 @@
 
 
 Intégration Home Assistant pour les tondeuses Worx Landroid Vision, Vision Cloud et RTK, construite sur [`pyworxcloud`](https://github.com/MTrab/pyworxcloud), avec sa propre card de tableau de bord.
-
-> 🇬🇧 [Read in English](README.md)
 
 ## Fonctionnalités
 
