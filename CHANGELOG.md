@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.3.1 - 2026-11-02
+
+### Documentation
+
+- Bigger language buttons at the top of the English and French READMEs.
+
 ## 3.3.0 - 2026-10-28
 
 ### Added
