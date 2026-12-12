@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.3.2 - 2026-12-12
+
+### Changed
+
+- **Bumped pyworxcloud from 6.4.2 to 6.5.0**, the version landroid_cloud 7.2.0 requires. Home Assistant loads a single version of the library, so with both integrations installed the older one could win and landroid_cloud then failed to start. No change in behaviour here.
+
 ## 3.3.1 - 2026-11-02
 
 ### Documentation

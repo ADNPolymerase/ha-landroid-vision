@@ -788,7 +788,7 @@ class WorxVisionCoordinator(DataUpdateCoordinator[dict[str, DeviceHandler]]):
     async def _async_release_stale_mqtt(self) -> None:
         """Stop the previous MQTT client before connect() creates a new one.
 
-        pyworxcloud 6.4.2's connect() always creates a new MQTT client with a
+        pyworxcloud 6.5.0's connect() always creates a new MQTT client with a
         new client id and does not stop the old one. The old paho client keeps
         reconnecting in its own thread and delivering the same updates, so
         every reconnect would leave one more client behind. The library's own

@@ -1,6 +1,6 @@
 """Tests for stopping the previous MQTT client before reconnecting.
 
-pyworxcloud 6.4.2's connect() creates a new MQTT client and leaves the old
+pyworxcloud 6.5.0's connect() creates a new MQTT client and leaves the old
 one running, so every reconnect done by the integration would leave one more
 paho client behind, reconnecting on its own and delivering the same updates.
 """

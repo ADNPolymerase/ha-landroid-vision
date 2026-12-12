@@ -19,7 +19,7 @@
     "pyworxcloud"
   ],
   "requirements": [
-    "pyworxcloud==6.4.2"
+    "pyworxcloud==6.5.0"
   ],
-  "version": "3.3.1"
+  "version": "3.3.2"
 }
